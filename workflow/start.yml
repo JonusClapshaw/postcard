@@ -8,4 +8,5 @@ jobs:
   postcard:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
       - run: node --version
